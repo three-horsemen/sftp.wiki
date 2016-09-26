@@ -1,18 +1,15 @@
 About
 ===
-***
 All resources refered to during development of security module.
 
 References
 ---
 
 ###Encryption procedure:###
-
 1. http://andrea.corbellini.name/2015/05/17/elliptic-curve-cryptography-a-gentle-introduction/
 2. http://searchsecurity.techtarget.com/definition/asymmetric-cryptography
 
 ###Diffie-Hellman Key Exchange:###
----
 1. https://weakdh.org/
 2. http://searchsecurity.techtarget.com/definition/Diffie-Hellman-key-exchange
 3. https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf
