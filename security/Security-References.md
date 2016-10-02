@@ -15,6 +15,8 @@ References
 3. https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf
 4. http://crypto.stackexchange.com/questions/30328/why-does-the-modulus-of-diffie-hellman-need-to-be-a-prime
 5. https://www.mtholyoke.edu/courses/quenell/s2003/ma139/js/powermod.html
+6. https://weakdh.org/logjam.html
+7. https://www.schneier.com/blog/archives/2015/05/the_logjam_and_.html
 
 ###RSA Encryption###
 1. http://crypto.stackexchange.com/questions/71/how-can-i-generate-large-prime-numbers-for-rsa
@@ -28,3 +30,6 @@ References
 9. http://www.geeksforgeeks.org/basic-and-extended-euclidean-algorithms/
 10. http://security.stackexchange.com/questions/7483/is-there-a-simple-example-of-an-asymmetric-encryption-decryption-routine
 11. http://crypto.stackexchange.com/questions/1662/how-can-one-securely-generate-an-asymmetric-key-pair-from-a-short-passphrase
+
+###Random Number Generation###
+1. http://preshing.com/20121224/how-to-generate-a-sequence-of-unique-random-integers/
