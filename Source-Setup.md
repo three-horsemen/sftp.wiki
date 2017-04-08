@@ -1,4 +1,14 @@
-Setup
+Installing dependencies
+---
+Currently, the dependencies have to be setup manually. The setup has been tested on Ubuntu 14.04, 15.10, 16.04 and Kali Linux 2.0.
+###Dependencies
+1. [CMake](https://cmake.org/install/)
+2. Boost 1.54
+3. [SQLite3](http://www.w3resource.com/sqlite/sqlite-download-installation-getting-started.php)
+###Instructions
+The approach of installing these dependencies vary depending on the OS, however, it is straightforward in ubuntu using apt-get. However, the dedicated approach has been [documented](/three-horsemen/sftp/wiki/Kali-Linux-2.0) by us for Kali Linux 2.0.
+
+Build from source
 ---
 1. Clone the repository as a folder called 'src/'.
 2. Create another folder in the same level called 'build/'.
